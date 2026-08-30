@@ -7,7 +7,7 @@ export default function Home() {
         </h1>
 
         <p className="mt-4 text-2xl">
-          My name is Poulomi Maiti.
+          My name is Poulomi Maiti, and I am learning Next.js.
         </p>
       </div>
     </main>
